@@ -26,8 +26,5 @@
     What would happen if AI was unavailable during an exam or job test?
 
 # My solution:
-    I will try to understand the exam or test first
-
-
-
+    I will try to understand the exam or test questions first then solve the questions. 
 
